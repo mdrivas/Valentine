@@ -56,13 +56,13 @@ export function ValentineImages() {
         )}
       >
         <div className="relative aspect-[4/5] w-full overflow-hidden rounded-xl shadow-lg">
-          <Image
-            src={IMAGE_SRCS[2]!}
-            alt="Us"
-            fill
-            className="object-cover"
-            sizes="(max-width: 768px) 100vw, 448px"
-            unoptimized
+          <video
+            src={IMAGE_SRCS[2]}
+            className="w-full h-full object-cover"
+            controls
+            autoPlay
+            loop
+            muted
           />
         </div>
       </div>

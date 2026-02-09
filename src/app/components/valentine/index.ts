@@ -1,8 +1,10 @@
+export { IntroLanding } from "./IntroLanding";
 export { ValentineMessage } from "./ValentineMessage";
 export { ScrollDownIndicator } from "./ScrollDownIndicator";
 export { ValentineImages } from "./ValentineImages";
 export { ValentineQuestion } from "./ValentineQuestion";
 export { PaperChoice } from "./PaperChoice";
 export { CelebrationOverlay } from "./CelebrationOverlay";
+export { StickerEnvelope } from "./StickerEnvelope";
 export { useScrollReveal } from "./useScrollReveal";
 export * from "./constants";
