@@ -5,10 +5,10 @@ export const AUDIO_SRC =
 export const AUDIO_START_TIME = 132; // 2:12 (3s of music before first lyric)
 
 export const INTRO_VIDEOS = [
-  "/videos/ScreenRecording_02-06-2026 19-55-37_1.MOV",
-  "/videos/ScreenRecording_02-06-2026 19-59-48_1.MOV",
-  "/videos/ScreenRecording_02-06-2026 20-32-54_1.MOV",
-  "/videos/ScreenRecording_02-06-2026 20-38-59_1.MOV",
+  "/videos/ScreenRecording_02-06-2026 19-55-37_1.mp4",
+  "/videos/ScreenRecording_02-06-2026 19-59-48_1.mp4",
+  "/videos/ScreenRecording_02-06-2026 20-32-54_1.mp4",
+  "/videos/ScreenRecording_02-06-2026 20-38-59_1.mp4",
 ];
 
 // Timestamps are relative to AUDIO_START_TIME (0 = 2:12)
